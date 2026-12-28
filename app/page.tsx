@@ -231,7 +231,7 @@ export default function Home() {
           <div className="hero-meta">
             <span>
               <MapPin size={15} />
-              Los Angeles, CA
+              Boston, MA
             </span>
 
             <span className="available-dot">
