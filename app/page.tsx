@@ -207,7 +207,7 @@ export default function Home() {
           <h1>I build production-ready software across the stack.</h1>
 
           <p className="hero-intro">
-            I&apos;m a full-stack software engineer based in California, with
+            I&apos;m a full-stack software engineer based in Boston, with
             hands-on experience shipping production features, backend APIs,
             real-time systems, and cloud-deployed applications. I enjoy owning
             a problem end-to-end, from interface and API design to data,
