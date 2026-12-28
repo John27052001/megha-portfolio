@@ -12,6 +12,24 @@ const GITHUB = "https://github.com/John27052001";
 const LINKEDIN = "https://www.linkedin.com/in/megha-john-babu/";
 
 const projects = [
+  {
+  title: "SupportFlow AI",
+  tag: "AI + support",
+  description:
+    "A full-stack support inbox for organizing and managing tickets. It includes 7 ticket views, ticket creation, search, assignment, and analytics, plus OpenRouter suggestions for ticket categories, priorities, and reply drafts with human review.",
+  stack: [
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "OpenRouter",
+    "Zod",
+  ],
+  github: "https://github.com/John27052001/supportflow-ai-project",
+  live: "https://supportflow-ai-project.onrender.com/",
+},
+  
     {
     title: "AgentFlow",
     tag: "AI + workflow",
